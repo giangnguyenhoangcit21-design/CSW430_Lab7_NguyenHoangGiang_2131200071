@@ -1,0 +1,44 @@
+# Node dependencies
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+
+# Cấu hình môi trường (Bảo mật)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Trình soạn thảo mã (IDEs)
+.vscode/
+.idea/
+*.suo
+*.sln
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Android build & cache (Đây là phần chặn CMake và rác)
+android/app/build/
+android/app/.cxx/
+android/.gradle/
+android/build/
+android/local.properties
+*.jks
+*.keystore
+
+# iOS build
+ios/Pods/
+ios/build/
+ios/Index/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# Metro Bundler & Expo
+.expo/
+dist/
+web-build/
+.metro-health-check*
